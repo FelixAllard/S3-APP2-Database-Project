@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/App2Problematique.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/DropSchema.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/ExampleDataAdder.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/TableauTest/TableauDataCreate.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/TriggerTest/TriggerTest.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/Validation/AreTablesEmpty.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/Validation/Chevauchement.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/Validation/GestionCubicules.sql.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/Validation/TableShower.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/Validation/TableauReservation.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+    <file url="file://$PROJECT_DIR$/Validation/TableauReservationnotNull.sql" value="c5320596-909a-4008-8430-5638c8d443bb" />
+  </component>
+</project>
